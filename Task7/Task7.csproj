@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Task7</AssemblyName>
+    <RootNamespace>Task7</RootNamespace>
+    <ApplicationIcon />
+    <StartupObject>Task7.Program</StartupObject>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="tours.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="picture.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="logo_full_color.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="import_data.sql" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
